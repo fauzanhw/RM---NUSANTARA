@@ -9,6 +9,15 @@
   <link rel="manifest" href="./manifest.json">
   <link rel="stylesheet" href="./style.css">
 </head>
+  <script>
+  // Paksa masuk setelah 4 detik, biar gak muter terus
+  setTimeout(() => {
+    const loading = document.getElementById('loading-screen') || document.querySelector('.loading-screen') || document.getElementById('loading');
+    if (loading) loading.style.display = 'none';
+    const menu = document.getElementById('main-menu') || document.querySelector('.main-menu');
+    if (menu) menu.style.display = 'flex';
+  }, 4000);
+</script>
 <body>
   <div id="loading" class="loading"><div class="loader"></div><strong>RUMAH MAKAN NUSANTARA 3D</strong><span>Menyiapkan restoran...</span></div>
   <header class="topbar">
