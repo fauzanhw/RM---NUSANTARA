@@ -1,7 +1,6 @@
-import {RestaurantScene} from "./js/scene.js";
-import {loadLocal,saveLocal,saveCloud,loadCloud,defaultState} from "./js/save-system.js";
-import {FOOD,addExp} from "./js/economy.js";
-import {firebaseConfig,firebaseReady} from "./firebase-config.js";
+import {RestaurantScene} from "./scene.js";
+import {loadLocal,saveLocal,saveCloud,loadCloud,defaultState} from "./save-system.js";
+import {FOOD,addExp} from "./economy.js";
 
 let state=loadLocal(), db=null, auth=null, user=null, scene=null, orders=[], customerMeshes=[], toastTimer;
 const $=id=>document.getElementById(id);
