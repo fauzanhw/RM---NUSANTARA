@@ -1,0 +1,9 @@
+{
+  "name": "Rumah Makan Nusantara 3D",
+  "short_name": "RM Nusantara",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#14231b",
+  "theme_color": "#14231b",
+  "description": "Game simulasi mengelola rumah makan Nusantara."
+}

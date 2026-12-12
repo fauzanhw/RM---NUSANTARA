@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14251d">
+  <meta name="description" content="Rumah Makan Nusantara 3D - bangun dan kelola restoran impianmu.">
+  <title>Rumah Makan Nusantara 3D</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="loading" class="loading"><div class="loader"></div><strong>RUMAH MAKAN NUSANTARA 3D</strong><span>Menyiapkan restoran...</span></div>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">🍜</span><div><b>RUMAH MAKAN</b><small>NUSANTARA 3D</small></div></div>
+    <div class="resources"><span>🪙 <b id="coins">500</b></span><span>💎 <b id="gems">10</b></span><span>⭐ Lv. <b id="level">1</b></span></div>
+    <button id="accountBtn" class="small-btn">Login Google</button>
+  </header>
+
+  <main class="layout">
+    <section class="game-wrap">
+      <div id="game"></div>
+      <div class="scene-label"><span class="live-dot"></span> RESTORAN KAMU <small id="dayLabel">Hari 1</small></div>
+      <div class="hint" id="hint">Ketuk meja untuk melayani pelanggan. Ketuk dapur untuk memasak.</div>
+      <div class="bottom-actions">
+        <button class="action-btn primary" id="serveBtn">🍽️ Layani</button>
+        <button class="action-btn" id="cookBtn">🍳 Masak</button>
+        <button class="action-btn" id="buildBtn">🪑 Bangun</button>
+        <button class="action-btn" id="shopBtn">🛒 Toko</button>
+      </div>
+    </section>
+
+    <aside class="sidebar">
+      <nav class="tabs">
+        <button class="tab active" data-tab="overview">Ringkasan</button>
+        <button class="tab" data-tab="menu">Menu</button>
+        <button class="tab" data-tab="upgrade">Upgrade</button>
+      </nav>
+      <section class="panel active" id="panel-overview">
+        <h2>Restoran Saya</h2>
+        <p class="muted">Kelola warungmu dan buat pelanggan puas!</p>
+        <div class="stat-grid">
+          <div class="stat"><small>Pelanggan dilayani</small><b id="served">0</b></div>
+          <div class="stat"><small>Reputasi</small><b id="rep">⭐ 1.0</b></div>
+          <div class="stat"><small>Meja tersedia</small><b id="tables">3</b></div>
+          <div class="stat"><small>Pendapatan</small><b id="earned">0</b></div>
+        </div>
+        <h3>Pesanan masuk</h3>
+        <div id="orders" class="orders"><div class="empty">Belum ada pesanan. Pelanggan akan datang sebentar lagi.</div></div>
+        <h3>Aktivitas</h3>
+        <div id="activity" class="activity">Restoran siap dibuka!</div>
+      </section>
+      <section class="panel" id="panel-menu">
+        <h2>Daftar Menu</h2>
+        <p class="muted">Pilih makanan untuk dimasak.</p>
+        <div id="menuList" class="menu-list"></div>
+      </section>
+      <section class="panel" id="panel-upgrade">
+        <h2>Pengembangan</h2>
+        <p class="muted">Gunakan koin untuk memperbesar restoran.</p>
+        <div class="upgrade-card"><div><b>Tambah meja</b><small>Tambah kapasitas pelanggan</small></div><button id="buyTable">🪙 250</button></div>
+        <div class="upgrade-card"><div><b>Dapur lebih cepat</b><small>Kurangi waktu memasak</small></div><button id="buyKitchen">🪙 350</button></div>
+        <div class="upgrade-card"><div><b>Dekorasi premium</b><small>Naikkan reputasi restoran</small></div><button id="buyDecor">🪙 400</button></div>
+        <div class="upgrade-card"><div><b>Perluas ruangan</b><small>Buka area restoran baru</small></div><button id="buyExpand">🪙 900</button></div>
+      </section>
+    </aside>
+  </main>
+
+  <div class="mobile-help">Geser satu jari untuk memutar kamera • Cubit untuk zoom • Ketuk objek untuk berinteraksi</div>
+
+  <dialog id="modal">
+    <div class="modal-head"><h2 id="modalTitle">Rumah Makan</h2><button id="closeModal" class="close">✕</button></div>
+    <div id="modalBody"></div>
+  </dialog>
+  <div id="toast" class="toast"></div>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
